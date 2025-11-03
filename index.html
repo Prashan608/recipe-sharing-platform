@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Sharing Platform 🍳</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global styling -->
+</head>
+
+<body class="home-page">
+  <!-- ✅ Updated Responsive Header -->
+  <header class="main-header">
+    <div class="logo">
+      <h1>🍳 Recipe Sharing Platform</h1>
+    </div>
+
+    <!-- 🍔 Hamburger Icon -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+
+    <!-- ✅ Navigation Menu -->
+    <nav id="navMenu">
+      <a href="index.html">🏠 Home</a>
+      <a href="explore.html">🔎 Explore</a>
+      <a href="favourites.html">❤️ Favorites</a>
+      <a href="addRecipe.html">➕ Add Recipe</a> <!-- ✅ New Link Added -->
+      <a href="about.html">ℹ️ About</a>
+      <a href="contact.html">📞 Contact</a>
+
+      <!-- 👤 User Section -->
+      <div id="userInfo">
+        <span id="userEmail">Welcome, Guest!</span>
+        <button id="logoutBtn" style="display: none;">Logout</button>
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="signup.html" id="signupLink">Signup</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="hero">
+    <div class="hero-content">
+      <h2>Welcome to the World of Flavors!</h2>
+      <p>Discover, share, and enjoy recipes from food lovers around the world.</p>
+      <a href="explore.html" class="btn">🍲 Explore Recipes</a>
+      <a href="addRecipe.html" class="btn secondary-btn">➕ Add Your Recipe</a> <!-- ✅ Call to Action Button -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Recipe Sharing Platform | Made ❤️ by Prashant Mishra</p>
+  </footer>
+
+  <!-- JS -->
+  <script type="module" src="js/index.js"></script>
+
+  <!-- ✅ Toggle Menu Script -->
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+    menuToggle.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

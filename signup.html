@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Recipe Sharing Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global styling -->
+</head>
+<body class="signup-page">
+  <div class="signup-container">
+    <h2>Create an Account</h2>
+    <input type="email" id="signupEmail" placeholder="Enter your email" />
+    <input type="password" id="signupPassword" placeholder="Enter your password" />
+    <button id="signupBtn">Sign Up</button>
+    <p id="message"></p>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Recipe | Recipe Sharing Platform</title>
+  <link rel="stylesheet" href="css/addRecipe.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global Styling -->
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="container">
+      <h1>🍳 Add Your Recipe</h1>
+      <nav>
+        <a href="explore.html">⬅ Back to Explore</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="add-recipe-container">
+    <form id="addRecipeForm" class="add-recipe-form">
+      <h2>Share Your Recipe</h2>
+
+      <label for="title">Recipe Title</label>
+      <input type="text" id="title" placeholder="Enter recipe title" required />
+
+      <label for="category">Category</label>
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="dinner">Dinner</option>
+      </select>
+
+      <label for="ingredients">Ingredients (comma-separated)</label>
+      <textarea id="ingredients" placeholder="e.g., Flour, Milk, Eggs" required></textarea>
+
+      <label for="instructions">Instructions</label>
+      <textarea id="instructions" placeholder="Enter cooking steps" required></textarea>
+
+      <label for="image">Recipe Image URL</label>
+      <input type="url" id="image" placeholder="https://example.com/recipe.jpg" required />
+
+      <button type="submit" class="btn">➕ Add Recipe</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Recipe Sharing Platform | Made ❤️ by Prashant Mishra</p>
+  </footer>
+
+  <script src="js/addRecipe.js"></script>
+</body>
+</html>

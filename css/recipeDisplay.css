@@ -1,0 +1,177 @@
+/* ==============================
+   🍳 Recipe Display & Details Page
+   ============================== */
+
+/* ===== Header ===== */
+.main-header {
+  text-align: center;
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: white;
+  padding: 25px 10px;
+  border-bottom: 3px solid #2a9d8f;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* ===== Filter Buttons ===== */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-btn {
+  background: linear-gradient(135deg, #2a9d8f, #21867a);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: linear-gradient(135deg, #21867a, #1e7d73);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(42, 157, 143, 0.3);
+}
+
+/* ===== Recipe Grid Layout ===== */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Recipe Card Styling ===== */
+.recipe-card {
+  background-color: #fff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Recipe Image ===== */
+.recipe-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* ===== Recipe Title ===== */
+.recipe-card h3 {
+  color: #2a9d8f;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* ===== Recipe Description ===== */
+.recipe-card p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* ===== View Details Button ===== */
+.view-btn {
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: linear-gradient(135deg, #e76f51, #f4a261);
+  transform: scale(1.05);
+}
+
+/* ===== Favorite (Heart) Button ===== */
+.favorite-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #e76f51;
+  transition: all 0.3s ease;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.2);
+}
+
+.favorite-btn.active {
+  color: #f4a261;
+}
+
+/* ===== Category Label ===== */
+.category {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #2a9d8f;
+  color: white;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  background-color: #fff8ec;
+  padding: 1rem 0;
+  border-top: 2px solid #f4a261;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .recipe-grid {
+    padding: 40px 20px;
+  }
+
+  .main-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .recipe-card img {
+    height: 150px;
+  }
+}

@@ -1,0 +1,580 @@
+
+
+ /* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Body Styling ===== */
+body {
+  background-color: #fffaf3;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header Section ===== */
+.main-header {
+  background-color: #fff8ec;
+  border-bottom: 2px solid #f4a261;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: #2a9d8f;
+  font-weight: 700;
+}
+
+/* ===== Navigation ===== */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #e76f51;
+}
+
+/* ===== User Info Section ===== */
+#userInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#userEmail {
+  font-weight: 500;
+  color: #2a9d8f;
+}
+
+#logoutBtn {
+  background-color: #e76f51;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background-color: #d64545;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 85vh;
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.7),
+      rgba(255, 255, 255, 0.8)
+    ),
+    url("../images/food-bg.jpg") center/cover no-repeat;
+  padding: 2rem;
+}
+
+.hero-content {
+  max-width: 600px;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content h2 {
+  font-size: 2.2rem;
+  color: #2a9d8f;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  color: #444;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Button Styling ===== */
+.btn {
+  display: inline-block;
+  background-color: #2a9d8f;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+.btn:hover {
+  background-color: #21867a;
+  transform: translateY(-2px);
+}
+
+/* ===== Enhanced Explore Recipes Button ===== */
+.hero-content .btn {
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 5px 12px rgba(231, 111, 81, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-content .btn:hover {
+  background: linear-gradient(135deg, #e76f51, #f4a261);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(231, 111, 81, 0.4);
+}
+
+/* ==============================
+   🌿 Explore Recipes Section (Modern Style)
+   ============================== */
+.recipe-explore-section {
+  margin: 80px auto;
+  padding: 80px 40px;
+  max-width: 1200px;
+  background: linear-gradient(135deg, #fffdf7, #fff8ec);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.recipe-explore-section:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Heading */
+.recipe-explore-section h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #2a9d8f;
+  margin-bottom: 50px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+/* 🔍 Updated Search Bar Styling */
+#searchContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+#searchInput {
+  width: 70%;
+  max-width: 500px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  background: linear-gradient(#fff, #fff) padding-box,
+              linear-gradient(135deg, #f4a261, #2a9d8f) border-box;
+  box-shadow: 0 4px 12px rgba(42, 157, 143, 0.15);
+  transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+  border-color: transparent;
+  box-shadow: 0 0 12px rgba(42, 157, 143, 0.4);
+  transform: scale(1.02);
+}
+
+/* Search Button */
+#searchBtn {
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(231, 111, 81, 0.25);
+}
+
+#searchBtn:hover {
+  background: linear-gradient(135deg, #e76f51, #f4a261);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(231, 111, 81, 0.35);
+}
+
+/* Filter Buttons */
+#filterContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background: linear-gradient(135deg, #2a9d8f, #21867a);
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: linear-gradient(135deg, #21867a, #1e7d73);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(42, 157, 143, 0.3);
+}
+
+/* Recipe Cards Grid */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+}
+
+/* Recipe Card Styling */
+.recipe-card {
+  background-color: #fff;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card h3 {
+  color: #2a9d8f;
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.recipe-card p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Optional: Category Label */
+.recipe-card .category {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #f4a261;
+  color: white;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  background-color: #fff8ec;
+  padding: 1rem 0;
+  border-top: 2px solid #f4a261;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .main-header .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .hero-content {
+    padding: 1.5rem;
+  }
+
+  .hero-content h2 {
+    font-size: 1.8rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #searchInput {
+    width: 90%;
+  }
+
+  .recipe-explore-section {
+    padding: 60px 20px;
+  }
+
+  #searchContainer {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #searchBtn {
+    width: 50%;
+  }
+}
+
+/* ---------- LOGIN PAGE ---------- */
+.login-page {
+  background: linear-gradient(to right, #fff1e6, #ffe0b3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background-color: #fff;
+  padding: 40px 35px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.login-container h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.login-container input {
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #ff6600;
+  box-shadow: 0 0 4px rgba(255, 102, 0, 0.3);
+}
+
+#loginBtn {
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#loginBtn:hover {
+  background-color: #e65c00;
+  transform: scale(1.05);
+}
+
+#message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.login-container p {
+  margin-top: 15px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.login-container a {
+  color: #ff6600;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+/* Animation for smooth entry */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 400px) {
+  .login-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .login-container h2 {
+    font-size: 1.5rem;
+  }
+}
+/* ---------- SIGNUP PAGE ---------- */
+.signup-page {
+  background: linear-gradient(to right, #ffe5b4, #ffd6a5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.signup-container {
+  background-color: #fff;
+  padding: 40px 35px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.signup-container h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.signup-container input {
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.signup-container input:focus {
+  outline: none;
+  border-color: #ff6600;
+  box-shadow: 0 0 4px rgba(255, 102, 0, 0.3);
+}
+
+#signupBtn {
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#signupBtn:hover {
+  background-color: #e65c00;
+  transform: scale(1.05);
+}
+
+#message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.signup-container p {
+  margin-top: 15px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.signup-container a {
+  color: #ff6600;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-container a:hover {
+  text-decoration: underline;
+}
+
+/* Animation (same as login) */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 400px) {
+  .signup-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .signup-container h2 {
+    font-size: 1.5rem;
+  }
+}
+

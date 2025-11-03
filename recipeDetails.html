@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Details | Recipe Sharing Platform</title>
+  <link rel="stylesheet" href="/css/recipeDetails.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global styling -->
+</head>
+
+<body>
+  <header class="main-header">
+    <h1>🍽 Recipe Details</h1>
+    <nav>
+      <a href="explore.html">⬅ Back to Explore</a>
+    </nav>
+  </header>
+
+  <!-- ✅ Recipe Details Section -->
+  <section id="recipeDetails" class="recipe-details-container">
+    <div class="recipe-image">
+      <img id="recipeImage" src="" alt="Recipe Image" />
+    </div>
+
+    <div class="recipe-content">
+      <h2 id="recipeTitle"></h2>
+      <p><strong>Category:</strong> <span id="recipeCategory"></span></p>
+
+      <h3>Ingredients:</h3>
+      <ul id="recipeIngredients"></ul>
+
+      <h3>Instructions:</h3>
+      <p id="recipeInstructions"></p>
+
+      <!-- ❤️ Favorite Button -->
+      <button id="favoriteBtn" class="favorite-btn">❤️ Add to Favorites</button>
+    </div>
+  </section>
+    <script>
+  // 🧪 Temporary Test Data for Preview
+  document.getElementById("recipeImage").src =
+    "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg";
+  document.getElementById("recipeTitle").textContent =
+    "Grilled Chicken with Lemon & Herbs";
+  document.getElementById("recipeCategory").textContent = "Dinner";
+
+  const ingredients = [
+    "Chicken Breast",
+    "Lemon Juice",
+    "Olive Oil",
+    "Garlic",
+    "Rosemary",
+    "Salt & Pepper"
+  ];
+  const ingredientsList = document.getElementById("recipeIngredients");
+  ingredients.forEach(item => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    ingredientsList.appendChild(li);
+  });
+
+  document.getElementById("recipeInstructions").textContent =
+    "Marinate chicken with lemon juice, olive oil, and herbs for 30 minutes. Grill for 10 minutes on each side until fully cooked. Serve hot with salad or rice.";
+</script>
+
+  <footer>
+    <p>© 2025 Recipe Sharing Platform | Made ❤️ by Prashant Mishra</p>
+  </footer>
+
+  <script src="/js/recipeDetails.js"></script>
+</body>
+</html>

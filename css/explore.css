@@ -1,0 +1,271 @@
+
+
+/* explore.css */
+
+/* Remove global duplications */
+body.explore-page {
+  background-color: #fafafa;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔹 Filter Section */
+.filter-section {
+  text-align: center;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.search-bar input {
+  padding: 0.7rem 1rem;
+  width: 80%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #ff7043;
+  box-shadow: 0 0 6px rgba(255, 112, 67, 0.4);
+}
+
+.filter-buttons {
+  margin-top: 1rem;
+}
+
+.filter-btn {
+  margin: 0.4rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #eee;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  background-color: #ffb299;
+  color: white;
+}
+
+.filter-btn.active {
+  background-color: #ff7043;
+  color: #fff;
+}
+
+/* 🔹 Recipes Container */
+.recipes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 🔹 Recipe Cards */
+.recipe-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.recipe-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.recipe-info h3 {
+  margin: 0.5rem 0;
+  color: #ff7043;
+}
+
+.recipe-info p {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+  .search-bar input {
+    width: 90%;
+  }
+
+  .recipes-container {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-card img {
+    height: 220px;
+  }
+}
+
+
+
+ /* body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdf6f0;
+  color: #333;
+}
+
+.main-header {
+  background-color: #ff7043;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.main-header nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.filter-section {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.filter-btn {
+  background-color: #ffe0b2;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #ff7043;
+  color: white;
+}
+
+.recipes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+  justify-items: center;
+}
+
+.recipe-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  max-width: 300px;
+}
+
+.recipe-card:hover {
+  transform: scale(1.05);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.recipe-info {
+  padding: 1rem;
+}
+
+.recipe-info h3 {
+  margin: 0 0 0.5rem;
+  color: #e64a19;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .search-bar input {
+    width: 250px;
+  }
+
+  .explore-container h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar input,
+  .search-bar button {
+    width: 100%;
+    margin: 5px 0;
+  }
+} 
+/* ===== Search Bar ===== */
+  .search-bar {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.search-bar input {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border: 2px solid #ff7043;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #e64a19;
+  box-shadow: 0 0 8px rgba(255, 112, 67, 0.4);
+} 
+.search-bar button {
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  margin-left: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #e5533d;
+}

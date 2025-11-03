@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Recipes | Recipe Sharing Platform 🍳</title>
+  <link rel="stylesheet" href="css/recipe.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global styling -->
+</head>
+
+<body class="explore-page">
+  <header class="main-header">
+    <h1>🍽 Explore Delicious Recipes</h1>
+
+    <!-- ✅ Corrected: Matching MealDB categories -->
+    <nav>
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="Breakfast">Breakfast</button>
+      <button class="filter-btn" data-category="Beef">Lunch</button>
+      <button class="filter-btn" data-category="Chicken">Dinner</button>
+    </nav>
+  </header>
+
+  <!-- ✅ Recipe container -->
+  <section id="recipeContainer" class="recipe-grid"></section>
+
+  <footer>
+    <p>© 2025 Recipe Sharing Platform | Made ❤️ by Prashant Mishra</p>
+  </footer>
+
+  <!-- ✅ JS -->
+  <script src="js/recipeDisplay.js"></script>
+</body>
+</html>

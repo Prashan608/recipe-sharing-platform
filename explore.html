@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Recipes 🍽</title>
+  <link rel="stylesheet" href="/css/explore.css" />
+  <link rel="stylesheet" href="css/global.css" /> <!-- ✅ Global styling -->
+</head>
+
+<body>
+  <!-- ✅ Header -->
+  <header class="main-header">
+    <h1>🍲 Explore Recipes</h1>
+    <nav>
+      <a href="../index.html">🏠 Home</a>
+      <a href="about.html">ℹ️ About</a>
+      <a href="contact.html">📞 Contact</a>
+      <a href="favourites.html">❤️ Favorites</a>
+    </nav>
+  </header>
+
+  <!-- ✅ Search & Filter Section -->
+  <section class="filter-section">
+    <div class="search-bar">
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="🔍 Search recipes by name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="breakfast">Breakfast</button>
+      <button class="filter-btn" data-category="lunch">Lunch</button>
+      <button class="filter-btn" data-category="dinner">Dinner</button>
+    </div>
+  </section>
+
+  <!-- ✅ Recipes Container -->
+  <main class="recipes-container" id="recipesContainer">
+    <!-- Recipes load dynamically from API -->
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>© 2025 Recipe Sharing Platform | Made ❤️ by Prashant Mishra</p>
+  </footer>
+
+  <script src="./js/explore.js"></script>
+</body>
+</html>
